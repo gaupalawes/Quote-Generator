@@ -32,3 +32,15 @@ const quotes = [
         author: "Dr. Seuss"
     }
 ];
+
+const quoteText = document.querySelector("#quote");
+const authorName = document.querySelector("#author");
+const nextQuoteBtn = document.querySelector("#nextQuote");
+
+nextQuoteBtn.addEventListener("click", ()=> {
+    const randomIndex = Math.floor(Math.random() * quotes.length);
+
+    quoteText.textContent = `"${quotes[randomIndex].quote}"`;
+    authorName.textContent = `— ${quotes[randomIndex].author}`;
+}
+);
